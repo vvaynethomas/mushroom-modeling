@@ -59,8 +59,8 @@ python -m unittest discover -s tests -v
 ```
 
 Further work is tracked in
-[reproduction and environment setup](https://github.com/vvaynethomas/mushroom-modeling/issues/3)
-and [evaluation design](https://github.com/vvaynethomas/mushroom-modeling/issues/4).
+reproduction and environment setup
+and evaluation design.
 
 ## Dataset and attribution
 
