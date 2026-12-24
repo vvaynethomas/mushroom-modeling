@@ -58,8 +58,7 @@ The [loader checks](tests/test_notebook_loaders.py) run offline with pandas:
 python -m unittest discover -s tests -v
 ```
 
-Further work is tracked in
-reproduction and environment setup
+Planned further work covers reproduction and environment setup,
 and evaluation design.
 
 ## Dataset and attribution
